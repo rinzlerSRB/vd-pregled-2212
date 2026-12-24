@@ -1,0 +1,3 @@
+# Demo: indeksiranje se zabranjuje oznakom noindex u svakoj stranici, a robot mora da pročita stranicu da bi je video.
+User-agent: *
+Allow: /
